@@ -1,6 +1,6 @@
 # OperatingSystems
 
-University project developed during the course of *Sistemi Operativi* (Operating Systems). The repository contains a simulation of a ledger of monetary transactions between users, with nodes that process transactions for a fee.
+University project developed during the course of *Sistemi Operativi* (Operating Systems), second year of university. The repository contains a simulation of a ledger of monetary transactions between users, with nodes that process transactions for a fee.
 
 ## Repository structure
 
